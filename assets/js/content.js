@@ -291,13 +291,13 @@ const PROGRAM = {
       d: { fr: "Pr Soumaya Cherkaoui (Directrice LINCS)", en: "Prof. Soumaya Cherkaoui (LINCS Director)" } },
     { start: "09:15", end: "09:45", type: "talk",
       t: { fr: "Conférence 1 — IBM Quantique", en: "Talk 1 — IBM Quantum" },
-      d: { fr: "Camille Brun-Jolicoeur (IBM Quantum).", en: "Camille Brun-Jolicoeur (IBM Quantum)." } },
+      d: { fr: "Camille Brun-Jolicoeur (IBM Quantum). « From an idea to qubits ».", en: "Camille Brun-Jolicoeur (IBM Quantum). \"From an idea to qubits\"." } },
     { start: "09:45", end: "10:45", type: "workshop",
       t: { fr: "Atelier 1 — Qiskit pratique", en: "Workshop 1 — Hands-on Qiskit" },
       d: { fr: "Animé par Philippe Karan (Institut Quantique, Université de Sherbrooke). Premiers circuits et algorithmes en Python.", en: "Led by Philippe Karan (Institut Quantique, Université de Sherbrooke). First circuits and quantum algorithms in Python." } },
     { start: "10:45", end: "11:15", type: "talk",
       t: { fr: "Conférence 2 — Quandela", en: "Talk 2 — Quandela" },
-      d: { fr: "Ning Ma (Quandela). L'informatique quantique photonique : applications et perspectives industrielles.", en: "Ning Ma (Quandela). Photonic quantum computing: industrial applications and perspectives." } },
+      d: { fr: "Ning Ma (Quandela). « Photonic Quantum-Walk Encodings for Temporal Link Prediction ».", en: "Ning Ma (Quandela). \"Photonic Quantum-Walk Encodings for Temporal Link Prediction\"." } },
     { start: "11:15", end: "12:15", type: "workshop",
       t: { fr: "Atelier 2 — MerLin (Quandela)", en: "Workshop 2 — MerLin (Quandela)" },
       d: { fr: "Animé par Rémi Bonnet (Quandela) [En ligne]. Découverte pratique du framework quantique MerLin.", en: "Led by Rémi Bonnet (Quandela) [Online]. Hands-on discovery of the MerLin quantum framework." } },
@@ -306,7 +306,7 @@ const PROGRAM = {
       d: { fr: "Dîner fourni et réseautage entre participants, chercheurs et conférenciers.", en: "Provided lunch and networking with participants, researchers, and speakers." } },
     { start: "13:15", end: "13:45", type: "talk",
       t: { fr: "Conférence 3 — Quantacet", en: "Talk 3 — Quantacet" },
-      d: { fr: "Martin Laforest (Quantacet). Investissement et écosystème des startups quantiques.", en: "Martin Laforest (Quantacet). Venture capital and the quantum startup ecosystem." } },
+      d: { fr: "Martin Laforest (Quantacet). « Do’s and don’t for building a successful quantum startup ».", en: "Martin Laforest (Quantacet). \"Do’s and don’t for building a successful quantum startup\"." } },
     { start: "13:45", end: "14:15", type: "talk",
       t: { fr: "Ma recherche quantique en 3 minutes", en: "My quantum research in 3 minutes" },
       d: { fr: "Étudiants des cycles supérieurs et chercheurs présentent leurs travaux innovants, chronomètre en main.",
@@ -417,9 +417,9 @@ const SPEAKERS = [
   {
     name: "Maxim Tremblay",
     group: "panel",
-    photo: "", // No photo: displays circular avatar with human icon
+    photo: "assets/img/speakers/maxime.jpeg",
     role: { fr: "Panéliste — Hydro-Québec", en: "Panelist — Hydro-Québec" },
-    link: "https://www.hydroquebec.com/"
+    link: "https://www.linkedin.com/in/maxime-tremblay-a04783439/"
   },
   {
     name: "Juliette Geoffrion",
@@ -494,7 +494,7 @@ const SPEAKERS = [
     name: "Kim Renaud",
     group: "mentors",
     photo: "assets/img/speakers/kim-renauld.jpg",
-    role: { fr: "Mentor (à confirmer)", en: "Mentor (to be confirmed)" },
+    role: { fr: "Mentor — Spécialiste du calcul quantique à Calcul Québec", en: "Mentor — Quantum Computing Specialist at Calcul Québec" },
     link: "https://www.linkedin.com/in/kim-renaud-985096135/"
   }
 ];

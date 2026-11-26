@@ -11,7 +11,7 @@ const SITE = {
 
   startISO: "2026-11-25T08:00:00-05:00",
   endISO:   "2026-11-26T17:45:00-05:00",
-  hackathonRevealISO: "2026-11-26T09:00:00-05:00",
+  hackathonRevealISO: "2027-11-26T09:00:00-05:00",
   registrationClosed: true,
 
   venue: {
@@ -565,7 +565,7 @@ if (typeof window !== "undefined") {
   var _rev = typeof SITE !== "undefined" && SITE.hackathonRevealISO ? new Date(SITE.hackathonRevealISO).getTime() : 0;
   var _prev = window.location && (window.location.search.indexOf("preview") !== -1 || window.location.hash === "#preview");
   if (_now >= _rev || _prev) {
-    HACKATHON_CHALLENGE = loadHackathonChallenge();
+    HACKATHON_CHALLENGE = null //loadHackathonChallenge();
   }
 }
 
